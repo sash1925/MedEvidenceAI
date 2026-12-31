@@ -1,0 +1,16 @@
+
+{
+  "hypertension.txt": {
+    "title": "Hypertension",
+    "organization": "World Health Organization",
+    "source_url": "https://www.who.int/news-room/fact-sheets/detail/hypertension",
+    "document_type": "Public health fact sheet"
+  },
+  "Malaria_FactSheet.pdf": {
+    "title": "Malaria Fact Sheet",
+    "organization": "World Health Organization",
+    "source_url": "https://iris.who.int/bitstream/handle/10665/204183/Fact_Sheet_WHD_2014_EN_1632.pdf",
+    "document_type": "Public health fact sheet",
+    "publication_year": 2014
+  }
+}
